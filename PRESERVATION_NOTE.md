@@ -48,3 +48,17 @@ For the original project, its development history, documentation, and any future
 - Original author: https://github.com/tsukumijima
 
 Please retain the original copyright and license notices when using or redistributing the preserved materials, and refer to the applicable license for the terms governing their use.
+
+## 6. A Personal Note of Respect and Gratitude
+
+On a personal note, the original author of pydtcpip has had a significant influence on my journey as a developer.
+
+Their work was one of the reasons I became interested in coding and eventually began exploring development through AI-assisted, vibe-coding approaches. That inspiration led me to undertake projects of my own and discover the satisfaction of building something through programming.
+
+For that, I have genuine respect and gratitude.
+
+I sincerely hope that whatever circumstances have made the original repository unavailable will be resolved soon, and that the original author will be able to return to their work in due time.
+
+This preservation mirror was created not because I wish to take the author's place, but because I respect what they have created and hope their work will remain accessible until they can return.
+
+I look forward to the day when the original repository is available again and this temporary mirror is no longer needed.
