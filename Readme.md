@@ -1,4 +1,13 @@
 <!-- omit in toc -->
+> **Unofficial Preservation Mirror**
+>
+> This is a temporary, unofficial preservation mirror of pydtcpip.
+>
+> Please read the [Preservation Note](https://github.com/tototaku-k/pydtcpip_mirror/blob/main/PRESERVATION_NOTE.md)
+> for information about this repository's purpose, status, and background.
+>
+> ---
+
 # pydtcpip - Unofficial Python implementation of DTCP-IP with DLNA/UPnP support
 
 [![PyPI](https://img.shields.io/pypi/v/pydtcpip?color=blue)](https://pypi.org/project/pydtcpip/)
