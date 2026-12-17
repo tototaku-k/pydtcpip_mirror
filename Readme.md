@@ -5,7 +5,9 @@
 >
 > Please read the [Preservation Note](https://github.com/tototaku-k/pydtcpip_mirror/blob/main/PRESERVATION_NOTE.md)
 > for information about this repository's purpose, status, and background.
->
+> 
+> I look forward to the day when the original repository is available again and this temporary mirror is no longer needed.
+> 
 > ---
 
 # pydtcpip - Unofficial Python implementation of DTCP-IP with DLNA/UPnP support
