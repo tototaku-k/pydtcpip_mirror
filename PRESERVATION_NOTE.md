@@ -53,7 +53,7 @@ Please retain the original copyright and license notices when using or redistrib
 
 On a personal note, the original author of pydtcpip has had a significant influence on my journey as a developer.
 
-Their work was one of the reasons I became interested in coding and eventually began exploring development through AI-assisted, vibe-coding approaches. That inspiration led me to undertake projects of my own and discover the satisfaction of building something through programming.
+Their work was one of the reasons I became interested in coding and eventually began exploring AI-assisted coding, including what is now often called "vibe coding. That inspiration led me to undertake projects of my own and discover the satisfaction of building something through programming.
 
 For that, I have genuine respect and gratitude.
 
